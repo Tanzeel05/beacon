@@ -53,6 +53,9 @@ jobs:
       - name: Push database schema
         run: npx prisma db push
 
+      - name: Seed database
+        run: npm run db:seed
+
       - name: Lint
         run: npm run lint
 
